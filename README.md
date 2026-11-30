@@ -37,7 +37,8 @@ Follow [SETUP.md](SETUP.md). You need a domain on Cloudflare, accounts with AWS,
 a phone with an IMAP mail app. Replace `thethinkingstack.fyi`, `sathish@thethinkingstack.fyi` and the bucket name
 `hosted-mailserver` with your own, including `MAILBOX` in `mail-fetch.service`.
 
-Keep passwords, keys and tokens out of the repository. The script reads its R2 keys from a file on the server.
+The script reads its R2 keys from `/etc/mail-fetch/r2.env` on the server, which is created in
+[step 5 of the setup](SETUP.md#5-r2).
 
 ## Limitations
 
