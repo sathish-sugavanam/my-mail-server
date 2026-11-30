@@ -42,7 +42,6 @@ The script reads its R2 keys from `/etc/mail-fetch/r2.env` on the server, which 
 
 ## Limitations
 
-- One user and one address.
 - No monitoring or mailbox backups yet. Both are next in the [backlog](BACKLOG.md).
 - Cloudflare can read incoming mail, and AWS can read outgoing mail.
 - It is a personal project that fits my setup, so test it before relying on it.
