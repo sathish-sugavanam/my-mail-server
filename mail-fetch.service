@@ -1,0 +1,19 @@
+[Unit]
+Description=Move new mail from R2 to Dovecot
+Wants=network-online.target
+After=network-online.target docker.service rspamd.service
+
+[Service]
+ExecStart=/usr/bin/python3 /usr/local/bin/mail-fetch
+EnvironmentFile=/etc/mail-fetch/r2.env
+Environment=MAILBOX=sathish@thethinkingstack.fyi
+Environment=PYTHONUNBUFFERED=1
+Restart=always
+RestartSec=10
+DynamicUser=yes
+StateDirectory=mail-fetch
+ProtectHome=yes
+NoNewPrivileges=yes
+
+[Install]
+WantedBy=multi-user.target

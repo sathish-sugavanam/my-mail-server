@@ -1,0 +1,22 @@
+# Secrets
+*.env
+.env*
+*.key
+*.crt
+*.pem
+*.csv
+users
+id_rsa*
+id_ed25519*
+
+# Mail and delivery data
+*.db
+*.db-*
+*.eml
+vmail/
+
+# Local files
+.DS_Store
+__pycache__/
+*.pyc
+.claude/
