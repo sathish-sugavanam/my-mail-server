@@ -1,6 +1,6 @@
 # My mail server
 
-A small, self-hosted mail server for one person and one domain. It sends and receives mail without opening
+A small, self-hosted mail server. It sends and receives mail without opening
 any mail ports to the internet: the server fetches new mail instead of accepting it.
 
 The design is explained in [Building My Own Mail Server](https://blog.thethinkingstack.fyi/posts/building-my-own-mail-server/).
