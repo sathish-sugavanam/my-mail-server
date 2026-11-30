@@ -22,8 +22,7 @@ check must run outside the server. Things to watch:
 | AWS budget alert, R2 usage alert | An unexpected bill ([PRICING.md](PRICING.md)) |
 
 ### 2. Mailbox backups
-Encrypted, every 10 minutes (Backblaze B2 candidate), with restore tests. Until a restore has been
-tested, keep bank, 2FA and account-recovery mail on Outlook.
+Encrypted, every 10 minutes (Backblaze B2 candidate), with restore tests.
 
 ## Loose ends from v1
 3. Rspamd is running. Confirm the spam test lands in Junk, and memory use is acceptable after
